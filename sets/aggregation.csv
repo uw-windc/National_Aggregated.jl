@@ -1,0 +1,145 @@
+name,aggregate,description,set
+111CA,agriculture,Farms,sector
+113FF,agriculture,"Forestry, fishing, and related activities",sector
+211,mining,Oil and gas extraction,sector
+212,mining,"Mining, except oil and gas",sector
+213,mining,Support activities for mining,sector
+22,utilities,Utilities,sector
+23,construction,Construction,sector
+321,manufacture,Wood products,sector
+327,manufacture,Nonmetallic mineral products,sector
+331,manufacture,Primary metals,sector
+332,manufacture,Fabricated metal products,sector
+333,manufacture,Machinery,sector
+334,manufacture,Computer and electronic products,sector
+335,manufacture,"Electrical equipment, appliances, and components",sector
+3361MV,manufacture,"Motor vehicles, bodies and trailers, and parts",sector
+3364OT,manufacture,Other transportation equipment,sector
+337,manufacture,Furniture and related products,sector
+339,manufacture,Miscellaneous manufacturing,sector
+311FT,manufacture,Food and beverage and tobacco products,sector
+313TT,manufacture,Textile mills and textile product mills,sector
+315AL,manufacture,Apparel and leather and allied products,sector
+322,manufacture,Paper products,sector
+323,manufacture,Printing and related support activities,sector
+324,manufacture,Petroleum and coal products,sector
+325,manufacture,Chemical products,sector
+326,manufacture,Plastics and rubber products,sector
+42,trade,Wholesale trade,sector
+441,trade,Motor vehicle and parts dealers,sector
+445,trade,Food and beverage stores,sector
+452,trade,General merchandise stores,sector
+4A0,trade,Other retail,sector
+481,transport,Air transportation,sector
+482,transport,Rail transportation,sector
+483,transport,Water transportation,sector
+484,transport,Truck transportation,sector
+485,transport,Transit and ground passenger transportation,sector
+486,transport,Pipeline transportation,sector
+487OS,transport,Other transportation and support activities,sector
+493,transport,Warehousing and storage,sector
+511,information,"Publishing industries, except internet (includes software)",sector
+512,information,Motion picture and sound recording industries,sector
+513,information,Broadcasting and telecommunications,sector
+514,information,"Data processing, internet publishing, and other information services",sector
+521CI,finance,"Federal Reserve banks, credit intermediation, and related activities",sector
+523,finance,"Securities, commodity contracts, and investments",sector
+524,finance,Insurance carriers and related activities,sector
+525,finance,"Funds, trusts, and other financial vehicles",sector
+HS,housing,Housing,sector
+ORE,housing,Other real estate,sector
+532RL,housing,Rental and leasing services and lessors of intangible assets,sector
+5411,services,Legal services,sector
+5415,services,Computer systems design and related services,sector
+5412OP,services,"Miscellaneous professional, scientific, and technical services",sector
+55,management,Management of companies and enterprises,sector
+561,admin,Administrative and support services,sector
+562,admin,Waste management and remediation services,sector
+61,education,Educational services,sector
+621,health,Ambulatory health care services,sector
+622,health,Hospitals,sector
+623,health,Nursing and residential care facilities,sector
+624,health,Social assistance,sector
+711AS,arts,"Performing arts, spectator sports, museums, and related activities",sector
+713,arts,"Amusements, gambling, and recreation industries",sector
+721,food,Accommodation,sector
+722,food,Food services and drinking places,sector
+81,other_services,"Other services, except government",sector
+GFGD,govt,Federal general government (defense),sector
+GFGN,govt,Federal general government (nondefense),sector
+GFE,govt,Federal government enterprises,sector
+GSLG,govt,State and local general government,sector
+GSLE,govt,State and local government enterprises,sector
+111CA,agriculture,Farms,commodity
+113FF,agriculture,"Forestry, fishing, and related activities",commodity
+211,mining,Oil and gas extraction,commodity
+212,mining,"Mining, except oil and gas",commodity
+213,mining,Support activities for mining,commodity
+22,utilities,Utilities,commodity
+23,construction,Construction,commodity
+321,manufacture,Wood products,commodity
+327,manufacture,Nonmetallic mineral products,commodity
+331,manufacture,Primary metals,commodity
+332,manufacture,Fabricated metal products,commodity
+333,manufacture,Machinery,commodity
+334,manufacture,Computer and electronic products,commodity
+335,manufacture,"Electrical equipment, appliances, and components",commodity
+3361MV,manufacture,"Motor vehicles, bodies and trailers, and parts",commodity
+3364OT,manufacture,Other transportation equipment,commodity
+337,manufacture,Furniture and related products,commodity
+339,manufacture,Miscellaneous manufacturing,commodity
+311FT,manufacture,Food and beverage and tobacco products,commodity
+313TT,manufacture,Textile mills and textile product mills,commodity
+315AL,manufacture,Apparel and leather and allied products,commodity
+322,manufacture,Paper products,commodity
+323,manufacture,Printing and related support activities,commodity
+324,manufacture,Petroleum and coal products,commodity
+325,manufacture,Chemical products,commodity
+326,manufacture,Plastics and rubber products,commodity
+42,trade,Wholesale trade,commodity
+441,trade,Motor vehicle and parts dealers,commodity
+445,trade,Food and beverage stores,commodity
+452,trade,General merchandise stores,commodity
+4A0,trade,Other retail,commodity
+481,transport,Air transportation,commodity
+482,transport,Rail transportation,commodity
+483,transport,Water transportation,commodity
+484,transport,Truck transportation,commodity
+485,transport,Transit and ground passenger transportation,commodity
+486,transport,Pipeline transportation,commodity
+487OS,transport,Other transportation and support activities,commodity
+493,transport,Warehousing and storage,commodity
+511,information,"Publishing industries, except internet (includes software)",commodity
+512,information,Motion picture and sound recording industries,commodity
+513,information,Broadcasting and telecommunications,commodity
+514,information,"Data processing, internet publishing, and other information services",commodity
+521CI,finance,"Federal Reserve banks, credit intermediation, and related activities",commodity
+523,finance,"Securities, commodity contracts, and investments",commodity
+524,finance,Insurance carriers and related activities,commodity
+525,finance,"Funds, trusts, and other financial vehicles",commodity
+HS,housing,Housing,commodity
+ORE,housing,Other real estate,commodity
+532RL,housing,Rental and leasing services and lessors of intangible assets,commodity
+5411,services,Legal services,commodity
+5415,services,Computer systems design and related services,commodity
+5412OP,services,"Miscellaneous professional, scientific, and technical services",commodity
+55,management,Management of companies and enterprises,commodity
+561,admin,Administrative and support services,commodity
+562,admin,Waste management and remediation services,commodity
+61,education,Educational services,commodity
+621,health,Ambulatory health care services,commodity
+622,health,Hospitals,commodity
+623,health,Nursing and residential care facilities,commodity
+624,health,Social assistance,commodity
+711AS,arts,"Performing arts, spectator sports, museums, and related activities",commodity
+713,arts,"Amusements, gambling, and recreation industries",commodity
+721,food,Accommodation,commodity
+722,food,Food services and drinking places,commodity
+81,other_services,"Other services, except government",commodity
+GFGD,govt,Federal general government (defense),commodity
+GFGN,govt,Federal general government (nondefense),commodity
+GFE,govt,Federal government enterprises,commodity
+GSLG,govt,State and local general government,commodity
+GSLE,govt,State and local government enterprises,commodity
+Used,other,"Scrap, used and secondhand goods",commodity
+Other,other,Noncomparable imports and rest-of-the-world adjustment,commodity
